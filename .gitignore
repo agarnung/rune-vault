@@ -1,0 +1,15 @@
+# OS / editor
+.DS_Store
+*.log
+
+# dependencies / build
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+*.py[cod]
+
+# secrets
+.env
+.env.*
