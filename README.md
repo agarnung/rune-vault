@@ -67,11 +67,11 @@ leaderboard diario y publicación del resultado como comentario sin spoilers.
 - `app/src/shared/game.ts` — motor de reglas puro y testeable.
 - `app/src/server/` — Hono + Redis + Reddit API.
 - `app/src/client/` — React 19 + Tailwind 4 (splash inline + juego expandido).
-- `app/tests/game.test.ts` — 12 tests unitarios.
+- `app/tests/` — 32 tests unitarios.
 
 ## Estado verificado
 
-- `npm run test:unit`: **12/12**.
+- `npm run test:unit`: **32/32**.
 - `npx tsc --build`: limpio.
 - `npm run build`: OK (`dist/client` + `dist/server`).
 
@@ -80,5 +80,5 @@ leaderboard diario y publicación del resultado como comentario sin spoilers.
 1. `npm run login` y crear/registrar la app `rune-vault`.
 2. `npm run deploy` e instalar en el subreddit de demo.
 3. Probar el post real: juego, victoria, derrota, racha, leaderboard y comentario.
-4. Grabar el vídeo <1 min y subirlo público.
+4. Revisar el vídeo <1 min (`video-edit/rune-vault-demo.mp4`) y subirlo a YouTube.
 5. Enviar en Devpost antes del **8-dic-2026, 18:00 PST**.
